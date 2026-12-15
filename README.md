@@ -106,6 +106,7 @@ Describe what you worked on, what was completed, any problems you encountered, a
 <img width="1278" height="707" alt="image" src="https://github.com/user-attachments/assets/f2c33960-5af1-418e-9c8b-72b6acf90280" />
 <img width="630" height="256" alt="image" src="https://github.com/user-attachments/assets/b1e6f25b-9c9a-4a4a-8917-80194e9d51d9" />
 <img width="579" height="799" alt="image" src="https://github.com/user-attachments/assets/47a1ce58-38bc-4366-ae68-f64d072cae92" />
+<img width="1341" height="902" alt="image" src="https://github.com/user-attachments/assets/c64b4b03-05d6-45ce-b8b4-316f58b1f4bf" />
 
 
 Organize and document important project files in this repository. Depending on the project, this may include:
