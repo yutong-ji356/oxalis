@@ -1,6 +1,6 @@
 # Project Name
 
-> Espurr - the neuroadaptive companion
+> A wearable clover that remembers the places you've been.
 
 ## Project Owner
 
@@ -8,30 +8,18 @@
 **Virginia Tech Email:** yutongji@vt.edu
 
 ## Project Overview
-A few months ago, I had a conversation with a friend on the walk home. I remember being happy afterward, but not a single thing we said.
+Oxalis is a wearable robotic clover that uses EEG and environmental sensing to form associations between experiences. When you return somewhere familiar, its leaves unfold. At home, you insert the clover into its lock-shaped charging dock to rediscover a memory from your previous visit.
 
-The moments I most want back are usually the ones I never thought to record, and pulling out my phone would have changed them anyway. Recording means stepping out of a moment to preserve it.
-
-So I'm building a cat.
-
-ESPURR is a wearable robot, named after the Pokémon Espurr, that sits on your head and responds to what's happening around you with small movements of its ears. It combines EEG with computer vision so that no single sensor determines its behavior. It doesn't know what you're thinking, and I don't want it pretending to. EEG is noisy and coarse, so I treat it as one weak hint that something might be happening, not a window into your mind.
-
-In companion mode, ESPURR uses that context to decide when to react and when to stay quiet. In listening mode, you can talk through your day and save it as a journal entry. At home, you set ESPURR on its dock and browse what you chose to keep in an interface modeled on Obsidian.
-
-So far, I've built the first EEG-to-motion prototype: Muse 2 recordings are filtered on the PYNQ-Z2's FPGA, and an adaptive detector running in Python on the ARM processor drives a servo. The camera and listening features are still in development.
-
-ESPURR never decides which moments matter. That stays with you. It just makes sure there's something to come back to.
+I chose the clover because finding a four-leaf clover feels a lot like remembering something unexpected. You find something special in a place you've passed a hundred times.
 
 
 ## What I Hope to Learn
-I want to learn how to build a robot that can make decisions based on what's happening around it rather than just following predefined commands. ESPURR gives me a chance to work more deeply with embedded hardware and explore how different sensors can influence a robot's behavior. I'm also interested in understanding what makes a robotic companion feel natural to interact with.
+I want to explore computational models of forgetting and associative recall, and investigate whether physiological signals can help identify experiences we later find meaningful. I'm particularly interested in how forgetting something might make it more valuable to rediscover.
 
 ## Design and Implementation
-ESPURR uses a PYNQ-Z2 board, with FPGA logic handling EEG signal processing and Python running on the ARM processor to make decisions about how the robot responds.
+Oxalis began as ESPURR, an EEG-responsive robotic companion. I implemented a 101-tap FIR filter and RMS detector in Verilog on a PYNQ-Z2, using AXI DMA and adaptive detection on the ARM processor to drive a servo. All 2,000 tested FIR outputs matched my Python reference model.
 
-For Stage 1, I built a 101-tap FIR filter and RMS detector in Verilog, connected through AXI DMA. I then developed an adaptive detector in Python that compares EEG activity against a rolling baseline. Using recorded Muse 2 data, I tested the full pipeline and successfully triggered an SG90 servo through an Arduino Uno.
-
-I'm now working toward combining EEG with computer vision so ESPURR can react based on its surroundings rather than relying on brain signals alone. Future development will also include a listening mode for spoken journal entries and a charging dock where users can revisit saved moments through a private, sonder-inspired interface.
+I'm now developing a memory system that combines EEG, computer vision, audio, motion, and touch. Future work includes a custom EEG acquisition PCB, a mechanical clover, and a private archive that connects experiences across time.
 
 
 ## Bill of Materials
@@ -39,17 +27,10 @@ I'm now working toward combining EEG with computer vision so ESPURR can react ba
 | Item | Qty. | Estimated cost | Link |
 | --- | ---: | ---: | --- |
 | PYNQ-Z2 FPGA + ARM board | 1 | $158.90 | [Newark](https://www.newark.com/tul-corporation/1m1-m000127dev/tul-pynq-z2/dp/13AJ3027) |
-| Muse 2 EEG headband | 1 | $249.99 | [Muse](https://choosemuse.com/products/muse-2) |
+| Custom EEG acquisition PCB | 1 | TBD | TBD |
 | OV5640 camera breakout | 1 | $12.50 | [Adafruit](https://www.adafruit.com/product/5839) |
-| SG92R micro servos for ears | 2 | $11.90 | [Adafruit](https://www.adafruit.com/product/169) |
-| 8 Ω, 1 W mini speakers (four-pack; one used initially) | 1 pack | ~$8.00 | [Amazon](https://www.amazon.com/dp/B0CJNB3CR2) |
-| PAM8302 analog audio amplifier | 1 | $3.95 | [Adafruit](https://www.adafruit.com/product/2130) |
-| C&K three-position mode switch | 1 | $11.15 | [DigiKey](https://www.digikey.com/en/products/detail/c-k/A10303RNZQ/2055100) |
-| PLA filament for enclosure | 1 spool | ~$14.00 | [Amazon](https://www.amazon.com/dp/B0BM7WZPXJ) |
-| Electret microphone capsule | 1 | $1.50 | [Adafruit](https://www.adafruit.com/product/1064) |
-| 3.5 mm TRRS plug terminal block | 1 | $2.50 | [Adafruit](https://www.adafruit.com/product/2914) |
-
-**Estimated total:** $495.39 USD
+| MEMS microphone | 1 | TBD | TBD |
+| SG90 micro servo | 1 | Existing | — |
 
 ## Timeline and Milestones
 
@@ -99,6 +80,14 @@ Tested two EEG recordings and verified 2000/2000 matching outputs across DMA tra
 ### 2026-11-05
 Begun planning Stage 2 and verifying bill of materials.
 
+### 2026-12-15
+
+As I worked on ESPURR, I became more interested in what a robot could remember from an experience and how that memory could influence its future behavior. This led me to redesign ESPURR into Oxalis, a wearable clover that recognizes familiar environments and resurfaces past experiences.
+
+- Defined the sensing architecture using EEG, computer vision, audio, motion, and touch.
+- Planned a custom EEG acquisition PCB to replace the Muse 2 while retaining the existing FPGA processing pipeline.
+- Shifted the research focus toward computational memory, associative recall, and forgetting.
+  
 ### YYYY-MM-DD
 Describe what you worked on, what was completed, any problems you encountered, and what you plan to work on next.
 
