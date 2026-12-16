@@ -1,4 +1,4 @@
-# Project Name
+# oxalis.
 
 > A wearable clover that remembers the places you've been.
 
