@@ -8,19 +8,19 @@
 **Virginia Tech Email:** yutongji@vt.edu
 
 ## Project Overview
-A few months ago, I had a conversation with a friend on the walk home. I remember how happy I was afterward, but I couldn't tell you a single thing we talked about.
+A few months ago, I had a conversation with a friend on the walk home. I remember being happy afterward, but not a single thing we said.
 
-It's strange how the moments I wish I could revisit are usually the ones I never thought to record. And pulling out my phone in the middle of them would have made them feel different anyway.
+The moments I most want back are usually the ones I never thought to record, and pulling out my phone would have changed them anyway. Recording means stepping out of a moment to preserve it.
 
 So I'm building a cat.
 
-ESPURR is a wearable robotic companion named after the Pokémon Espurr. It sits on your head, notices what's happening around you, and reacts through little movements of its ears. I'm using EEG alongside computer vision so its behavior isn't tied to a single sensor or a fixed set of reactions. It doesn't know what you're thinking, and I don't want it pretending that it does.
+ESPURR is a wearable robot, named after the Pokémon Espurr, that sits on your head and responds to what's happening around you with small movements of its ears. It combines EEG with computer vision so that no single sensor determines its behavior. It doesn't know what you're thinking, and I don't want it pretending to. EEG is noisy and coarse, so I treat it as one weak hint that something might be happening, not a window into your mind.
 
-In companion mode, ESPURR uses its surroundings and physiological signals to decide when to interact or stay quiet. There's also a listening mode where you can talk about your day and save it as a journal entry. When you get home, you place ESPURR on its charging dock and explore the things you've chosen to keep through an interface inspired by Obsidian.
+In companion mode, ESPURR uses that context to decide when to react and when to stay quiet. In listening mode, you can talk through your day and save it as a journal entry. At home, you set ESPURR on its dock and browse what you chose to keep in an interface modeled on Obsidian.
 
-Right now, I've completed the first EEG-to-motion prototype. Recorded Muse 2 signals pass through an FPGA filter on a PYNQ-Z2, where Python running on the ARM processor uses an adaptive detector to control a servo. The camera and listening features are still in development.
+So far, I've built the first EEG-to-motion prototype: Muse 2 recordings are filtered on the PYNQ-Z2's FPGA, and an adaptive detector running in Python on the ARM processor drives a servo. The camera and listening features are still in development.
 
-I don't want ESPURR to tell people which moments are important. I want it to be a small companion that notices the world with them and gives them a way to look back on the parts they might have missed.
+ESPURR never decides which moments matter. That stays with you. It just makes sure there's something to come back to.
 
 
 ## What I Hope to Learn
