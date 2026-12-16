@@ -17,9 +17,11 @@ I chose the clover because finding a four-leaf clover feels a lot like rememberi
 I want to explore computational models of forgetting and associative recall, and investigate whether physiological signals can help identify experiences we later find meaningful. I'm particularly interested in how forgetting something might make it more valuable to rediscover.
 
 ## Design and Implementation
-Oxalis began as ESPURR, an EEG-responsive robotic companion. I implemented a 101-tap FIR filter and RMS detector in Verilog on a PYNQ-Z2, using AXI DMA and adaptive detection on the ARM processor to drive a servo. All 2,000 tested FIR outputs matched my Python reference model.
+Oxalis began as ESPURR, a wearable robotic cat whose ears moved in response to changes in EEG activity. I implemented a 101-tap FIR filter and RMS detector in Verilog on a PYNQ-Z2, using AXI DMA and adaptive detection on the ARM processor to drive a servo. All 2,000 tested FIR outputs matched my Python reference model.
 
-I'm now developing a memory system that combines EEG, computer vision, audio, motion, and touch. Future work includes a custom EEG acquisition PCB, a mechanical clover, and a private archive that connects experiences across time.
+Once I got the robot to respond to an experience, I started wondering what it would mean for it to remember one. I wanted to explore how past experiences could shape its behavior months later, which led me to redesign ESPURR around memory formation and associative recall.
+
+I'm now developing Oxalis using EEG, computer vision, audio, motion, and touch. Future work includes a custom EEG acquisition PCB, a mechanical clover that unfolds upon recognition, and a private archive connecting experiences across time.
 
 
 ## Bill of Materials
