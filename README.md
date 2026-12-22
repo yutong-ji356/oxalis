@@ -89,6 +89,18 @@ As I worked on ESPURR, I became more interested in what a robot could remember f
 - Defined the sensing architecture using EEG, computer vision, audio, motion, and touch.
 - Planned a custom EEG acquisition PCB to replace the Muse 2 while retaining the existing FPGA processing pipeline.
 - Shifted the research focus toward computational memory, associative recall, and forgetting.
+
+### 2026-12-21
+Vision work:
+Implement MobileNetV2 feature extraction and cosine similarity-based place recognition.
+Support multiple visual representations per location.
+Add confidence margins and temporal consistency to reduce false recognition.
+Implement adaptive image capture scheduling and redundancy detection.
+Introduce bounded working memory and trusted/provisional memory separation.
+Support user-assisted location identification and reversible memory consolidation.
+Add evaluation and benchmarking tools for recognition accuracy, storage usage, and search latency.
+Resolve ambiguity handling and consolidation bugs.
+Pass all 7 synthetic integration tests.
   
 ### YYYY-MM-DD
 Describe what you worked on, what was completed, any problems you encountered, and what you plan to work on next.
