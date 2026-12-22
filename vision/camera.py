@@ -1,25 +1,31 @@
-#only for acquiring images
-
 import cv2
 import time
 
+camera = None
+
+
 def capture():
-    camera = cv2.VideoCapture(0)
+    global camera
 
-    if not camera.isOpened():
-        camera.release()
-        raise RuntimeError("Camera could not open")
+    if camera is None:
+        camera = cv2.VideoCapture(0)
 
-    start = time.time()
-    success = False
-    frame = None
+        if not camera.isOpened():
+            raise RuntimeError("Camera could not open")
 
-    while time.time() - start < 2:
-        success, frame = camera.read()
+        time.sleep(2)
 
-    camera.release()
+    success, frame = camera.read()
 
     if not success:
         raise RuntimeError("Capture failed")
 
     return frame
+
+
+def close_camera():
+    global camera
+
+    if camera is not None:
+        camera.release()
+        camera = None
