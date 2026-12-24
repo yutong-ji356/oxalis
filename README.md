@@ -101,6 +101,13 @@ Support user-assisted location identification and reversible memory consolidatio
 Add evaluation and benchmarking tools for recognition accuracy, storage usage, and search latency.
 Resolve ambiguity handling and consolidation bugs.
 Pass all 7 synthetic integration tests.
+
+### 2026-12-22
+- Simulated differential frequency response and thermal noise in LTspice
+- Evaluated electrode impedance and common-mode interference
+- Compared differential capacitor values through parameter sweeps
+- Selected preliminary 10k resistors and 2.2nF differential capacitors
+- Implemented the first EEG input filter in KiCad
   
 ### YYYY-MM-DD
 Describe what you worked on, what was completed, any problems you encountered, and what you plan to work on next.
