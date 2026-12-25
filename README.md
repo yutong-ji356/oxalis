@@ -108,6 +108,15 @@ Pass all 7 synthetic integration tests.
 - Compared differential capacitor values through parameter sweeps
 - Selected preliminary 10k resistors and 2.2nF differential capacitors
 - Implemented the first EEG input filter in KiCad
+
+### 2026-12-24
+- Expanded differential input filtering to all four EEG channels.
+- Implemented ADS1299 power decoupling and internal reference capacitors.
+- Added FPGA SPI interface, control signals and test points.
+- Implemented preliminary bias feedback circuitry.
+- Configured unused inputs, GPIO termination and internal clock selection.
+- Selected a rechargeable 7.4 V LiPo battery architecture.
+- Added battery input connector, power switch and input capacitors.
   
 ### YYYY-MM-DD
 Describe what you worked on, what was completed, any problems you encountered, and what you plan to work on next.
