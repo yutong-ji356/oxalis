@@ -8,13 +8,15 @@
 **Virginia Tech Email:** yutongji@vt.edu
 
 ## Project Overview
-Oxalis is a wearable robotic clover that uses EEG and environmental sensing to form associations between experiences. When you return somewhere familiar, its leaves unfold. At home, you insert the clover into its lock-shaped charging dock to rediscover a memory from your previous visit.
+Oxalis is a clover-shaped wearable that explores the relationship between past and present experiences. Using EEG and visual place recognition, it maintains a persistent memory of previously encountered environments. When you return somewhere familiar, Oxalis aims to help you rediscover an experience associated with that place.
 
 I chose the clover because finding a four-leaf clover feels a lot like remembering something unexpected. You find something special in a place you've passed a hundred times.
 
 
 ## What I Hope to Learn
-I want to explore computational models of forgetting and associative recall, and investigate whether physiological signals can help identify experiences we later find meaningful. I'm particularly interested in how forgetting something might make it more valuable to rediscover.
+How can a wearable use neural signals and environmental context to help people reconnect with past experiences?
+
+I'm interested in how experiences become connected over time and whether physiological signals can provide additional context when revisiting a familiar environment. From an engineering perspective, I want to explore low-noise neural signal acquisition and real-time FPGA processing, and understand how these technologies can support a persistent memory system.
 
 ## Design and Implementation
 Oxalis began as ESPURR, a wearable robotic cat whose ears moved in response to changes in EEG activity. I implemented a 101-tap FIR filter and RMS detector in Verilog on a PYNQ-Z2, using AXI DMA and adaptive detection on the ARM processor to drive a servo. All 2,000 tested FIR outputs matched my Python reference model.
@@ -22,7 +24,13 @@ Oxalis began as ESPURR, a wearable robotic cat whose ears moved in response to c
 Once I got the robot to respond to an experience, I started wondering what it would mean for it to remember one. I wanted to explore how past experiences could shape its behavior months later, which led me to redesign ESPURR around memory formation and associative recall.
 
 I'm now developing Oxalis using EEG, computer vision, audio, motion, and touch. Future work includes a custom EEG acquisition PCB, a mechanical clover that unfolds upon recognition, and a private archive connecting experiences across time.
+Oxalis began as ESPURR, a wearable robotic cat whose ears moved in response to changes in EEG activity. I implemented a 101-tap FIR filter and RMS detector in Verilog on a PYNQ-Z2, using AXI DMA and adaptive detection on the ARM processor to drive a servo. All 2,000 tested FIR outputs matched my Python reference model.
 
+Once I got the robot to respond to an experience, I started wondering what it would mean for it to remember one. I became interested in how a previous encounter could influence its response to the same environment months later.
+
+I've since implemented a visual place recognition pipeline that autonomously discovers unfamiliar environments, recognizes previously encountered locations, and consolidates redundant memories.
+
+I'm currently designing a custom four-channel EEG acquisition PCB and developing an FPGA-based architecture for real-time neural signal processing. The next step is to integrate neural features into the existing persistent memory system and investigate whether they provide useful information beyond visual context alone.
 
 ## Bill of Materials
 
