@@ -125,6 +125,13 @@ Pass all 7 synthetic integration tests.
 - Configured unused inputs, GPIO termination and internal clock selection.
 - Selected a rechargeable 7.4 V LiPo battery architecture.
 - Added battery input connector, power switch and input capacitors.
+
+### 2026-12-26
+- Simulated 5 V analog and 3.3 V digital power regulation, including startup, line/load regulation, transient response, and PSRR.
+- Characterized EEG input filtering, electrode impedance sensitivity, thermal noise, and shared-reference crosstalk in LTspice.
+- Cross-checked the regulator and ADS1299 schematic connections against TI's datasheets.
+- Updated supply decoupling and added ISO7741 digital isolators for all eight FPGA–ADS1299 communication signals.
+- Separated FPGA and EEG power and ground nets in preparation for isolated power delivery.
   
 ### YYYY-MM-DD
 Describe what you worked on, what was completed, any problems you encountered, and what you plan to work on next.
