@@ -132,6 +132,15 @@ Pass all 7 synthetic integration tests.
 - Cross-checked the regulator and ADS1299 schematic connections against TI's datasheets.
 - Updated supply decoupling and added ISO7741 digital isolators for all eight FPGA–ADS1299 communication signals.
 - Separated FPGA and EEG power and ground nets in preparation for isolated power delivery.
+
+### 2026-12-28
+- Added battery input protection, including a fuse, reverse-polarity diode, and power switch.
+- Implemented bias feedback circuitry and added placeholders for electrode protection.
+- Resolved schematic ERC errors and assigned 63 of 74 component footprints.
+- Compared the EEG acquisition schematic against OpenBCI Cyton and TI's ADS1299 evaluation board.
+- Evaluated capacitive and dry-contact EEG sensing approaches.
+- Selected the nRF52840-based Raytac MDBT50Q-1MV2 for a planned transition to wireless EEG acquisition, preserving FPGA-based signal processing.
+- Reviewed the preliminary wireless power budget and existing regulator capacity.
   
 ### YYYY-MM-DD
 Describe what you worked on, what was completed, any problems you encountered, and what you plan to work on next.
