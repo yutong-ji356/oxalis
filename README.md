@@ -26,12 +26,6 @@ Once I got the robot to respond to an experience, I started wondering what it wo
 I'm now developing Oxalis using EEG, computer vision, audio, motion, and touch. Future work includes a custom EEG acquisition PCB, a mechanical clover that unfolds upon recognition, and a private archive connecting experiences across time.
 Oxalis began as ESPURR, a wearable robotic cat whose ears moved in response to changes in EEG activity. I implemented a 101-tap FIR filter and RMS detector in Verilog on a PYNQ-Z2, using AXI DMA and adaptive detection on the ARM processor to drive a servo. All 2,000 tested FIR outputs matched my Python reference model.
 
-Once I got the robot to respond to an experience, I started wondering what it would mean for it to remember one. I became interested in how a previous encounter could influence its response to the same environment months later.
-
-I've since implemented a visual place recognition pipeline that autonomously discovers unfamiliar environments, recognizes previously encountered locations, and consolidates redundant memories.
-
-I'm currently designing a custom four-channel EEG acquisition PCB and developing an FPGA-based architecture for real-time neural signal processing. The next step is to integrate neural features into the existing persistent memory system and investigate whether they provide useful information beyond visual context alone.
-
 ## Bill of Materials
 
 | Item | Qty. | Estimated cost | Link |
