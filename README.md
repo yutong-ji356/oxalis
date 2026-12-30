@@ -154,6 +154,10 @@ Describe what you worked on, what was completed, any problems you encountered, a
 <img width="1170" height="613" alt="image" src="https://github.com/user-attachments/assets/e1739175-cf30-4bf7-b599-e31aeefbdc55" />
 <img width="743" height="852" alt="image" src="https://github.com/user-attachments/assets/93c8543b-7863-4a64-9151-6bd34361f7dc" />
 
+pcb progress so far!
+<img width="452" height="400" alt="image" src="https://github.com/user-attachments/assets/d79ea757-c4ee-46db-9937-2aa8b67debfe" />
+
+
 
 Organize and document important project files in this repository. Depending on the project, this may include:
 
