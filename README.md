@@ -135,6 +135,16 @@ Pass all 7 synthetic integration tests.
 - Evaluated capacitive and dry-contact EEG sensing approaches.
 - Selected the nRF52840-based Raytac MDBT50Q-1MV2 for a planned transition to wireless EEG acquisition, preserving FPGA-based signal processing.
 - Reviewed the preliminary wireless power budget and existing regulator capacity.
+
+### 2026-12-29
+- Redesigned the EEG acquisition schematic for battery-powered BLE communication using the Raytac MDBT50Q-1MV2, retaining FPGA-based signal processing.
+- Integrated SPI communication between the ADS1299-4 and nRF52840, including SWD programming and debugging interfaces.
+- Designed a dual-threshold battery monitoring circuit using the TPS3700 for low-battery warnings and undervoltage shutdown.
+- Implemented manual startup, latched shutdown, and power-on reset using the HEF4013 and TPS3840.
+- Simulated battery threshold tolerances, voltage recovery, startup timing, and automatic restart prevention in LTspice using behavioral models.
+- Selected scalp EEG for the initial prototype while preserving support for future electrode configurations.
+- Completed all 92 preliminary footprint assignments and verified schematic connectivity with zero ERC errors.
+- Prepared the schematic for preliminary PCB layout, with electrode protection and hardware safety validation remaining.
   
 ### YYYY-MM-DD
 Describe what you worked on, what was completed, any problems you encountered, and what you plan to work on next.
