@@ -151,7 +151,7 @@ Describe what you worked on, what was completed, any problems you encountered, a
 
 ## Project Files
 <img width="1278" height="707" alt="image" src="https://github.com/user-attachments/assets/f2c33960-5af1-418e-9c8b-72b6acf90280" />
-<img width="1330" height="593" alt="image" src="https://github.com/user-attachments/assets/cb332332-d099-4c82-a2b0-00b73e1c8da5" />
+<img width="1170" height="613" alt="image" src="https://github.com/user-attachments/assets/e1739175-cf30-4bf7-b599-e31aeefbdc55" />
 <img width="743" height="852" alt="image" src="https://github.com/user-attachments/assets/93c8543b-7863-4a64-9151-6bd34361f7dc" />
 
 
