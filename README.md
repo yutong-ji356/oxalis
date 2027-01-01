@@ -32,9 +32,13 @@ Oxalis began as ESPURR, a wearable robotic cat whose ears moved in response to c
 | --- | ---: | ---: | --- |
 | PYNQ-Z2 FPGA + ARM board | 1 | $158.90 | [Newark](https://www.newark.com/tul-corporation/1m1-m000127dev/tul-pynq-z2/dp/13AJ3027) |
 | Custom EEG acquisition PCB | 1 | TBD | TBD |
-| OV5640 camera breakout | 1 | $12.50 | [Adafruit](https://www.adafruit.com/product/5839) |
-| MEMS microphone | 1 | TBD | TBD |
-| SG90 micro servo | 1 | Existing | — |
+| Arducam B0591 1080p HDR USB Camera Module | 1 | $19.99 | [Amazon](https://www.amazon.com/dp/B0FX47YSJQ) |
+| 304 stainless steel dowel pin (2 × 20 mm) | 2 | [Amazon](https://www.amazon.com/dp/B0F28WJHJW) |
+| Compression spring (4 mm OD × 0.3 mm wire × 15 mm) | 1 | [Amazon](https://www.amazon.com/dp/B08VDLX4NG) |
+| Custom 3D-printed clover enclosure and cover | 1 | PLA |
+| Custom 3D-printed concealed hinge assemblies | 2 | PLA |
+| Custom 3D-printed sliding latch | 1 | PLA |
+
 
 ## Timeline and Milestones
 
