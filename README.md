@@ -135,7 +135,6 @@ While developing ESPURR, I became increasingly interested in how a system could 
 
 ### 2026-12-30
 **stage 2 prelim EEG PCB layout complete**
-(my brain is fried..more to come tho!)
 
 - designed a 60 × 50 mm four-layer PCB with dedicated ground and split analog/digital power planes.
 - completed component placement and routing for all 116 nets, including four differential EEG channels, SPI communication, BLE, and power management.
@@ -157,6 +156,9 @@ Describe what you worked on, what was completed, any problems you encountered, a
 <img width="881" height="722" alt="image" src="https://github.com/user-attachments/assets/829bbc03-0691-43b4-8543-88973d1be6ff" />
 
 <img width="743" height="852" alt="image" src="https://github.com/user-attachments/assets/93c8543b-7863-4a64-9151-6bd34361f7dc" />
+
+<img width="727" height="489" alt="image" src="https://github.com/user-attachments/assets/67aefa13-8979-44ec-8ef2-fa3a697ec24c" />
+
 
 
 
