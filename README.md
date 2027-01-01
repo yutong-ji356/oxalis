@@ -138,15 +138,14 @@ While developing ESPURR, I became increasingly interested in how a system could 
 
 - designed a 60 × 50 mm four-layer PCB with dedicated ground and split analog/digital power planes.
 - completed component placement and routing for all 116 nets, including four differential EEG channels, SPI communication, BLE, and power management.
-- optimized routing, reducing total track length from 1,301 mm to 1,215 mm.
-- reorganized debugging test points and added labeled SWD programming connections.
-- completed silkscreen cleanup and 3D mechanical inspection, resolving all local DRC errors and warnings.
 - integrated component STEP models and verified Bluetooth module footprint dimensions against KiCad's reference footprint.
 - prepared a preliminary BOM with an estimated component cost of $78.80 per board.
-- developed an initial failure modes and effects analysis (FMEA) covering 17 potential failure modes.
 - planned a modular electrode protection daughterboard to support interchangeable scalp and in-ear electrode configurations.
-- defined a breadboard-based synthetic EEG testing approach for validating acquisition and FPGA processing before human-contact testing.
-  
+
+### 2026-12-31
+- developed a smooth clover-shaped enclosure in SolidWorks.
+- designed a removable back cover with integrated hinges and a sliding latch.
+
 ### YYYY-MM-DD
 Describe what you worked on, what was completed, any problems you encountered, and what you plan to work on next.
 
