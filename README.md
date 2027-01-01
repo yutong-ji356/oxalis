@@ -146,6 +146,9 @@ While developing ESPURR, I became increasingly interested in how a system could 
 - developed a smooth clover-shaped enclosure in SolidWorks.
 - designed a removable back cover with integrated hinges and a sliding latch.
 
+### 2027-01-01
+- continued developing the oxalis key enclosure in SolidWorks. made the key part.
+
 ### YYYY-MM-DD
 Describe what you worked on, what was completed, any problems you encountered, and what you plan to work on next.
 
